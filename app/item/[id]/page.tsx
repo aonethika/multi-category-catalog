@@ -23,7 +23,6 @@ export default async function ItemPage({
 
       <div className="max-w-5xl mx-auto">
 
-        {/* TITLE */}
         <div className="mb-3 text-center md:text-left">
 
           <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight">
@@ -36,10 +35,9 @@ export default async function ItemPage({
 
         </div>
 
-        {/* GRID */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
 
-          {/* IMAGE */}
+         
           <div className="rounded-2xl overflow-hidden border border-white/10 bg-[#0f172a] flex items-center justify-center p-3 sm:p-4">
 
             <img
@@ -50,7 +48,7 @@ export default async function ItemPage({
 
           </div>
 
-          {/* SPECIFICATIONS */}
+          
           <div className="pt-0 md:pt-1">
 
             <h2 className="text-xs uppercase tracking-widest text-gray-500 mb-4">
